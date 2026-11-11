@@ -1,2 +1,4 @@
 venv/
 MsWord.py
+config.bat
+node_modules
